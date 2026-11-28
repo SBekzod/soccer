@@ -1,26 +1,9 @@
-// NODEJS PACKAGES: CORE EXTERNAL FILE
-// EXTERNAL dependency devdependecy global
-
 const fs = require("fs");
 const moment = require("moment");
+const calculate = require("./calculate");
 
 const data = fs.readFileSync("./message.txt", "utf8");
 const time = moment().format("HH:mm:ss");
+const result = calculate(10, 5, "ayirish");
 
-console.log(data, time);
-
-/* 
-
-GIT COMMANDS:
-  - git init
-
-  - git add .
-  - git status
-  - git commit -m "feat/fix: message title"
-
-  - git remote
-  - git remote add origin HTTPS
-  - git pull origin master
-  - git push origin master
-
-*/
+console.log(data, time, result);
