@@ -12,7 +12,10 @@
     "test": "echo exit 1"
   },
   "dependencies": {
-    "moment": "^2.31.0"
+    "express": "^4.22.3",
+    "moment": "^2.31.0",
+    "node-schedule": "^2.1.2",
+    "sharp": "^0.32.6"
   },
   "devDependencies": {
     "nodemon": "^3.1.14"
